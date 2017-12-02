@@ -1,39 +1,45 @@
-### Ajax통신을 위해 필요한 객체 구조
+##  Ajax통신을 위해 필요한 객체 구조
 
-ClassName{
-   Field0;
-   Field1;
-  ...
-}
 
-TimeTable = {
-  String Name;
-  List<Lecture> LectureList;
-  List<GeneralTimeUnit> ExceptionalSchduleList;
-}
 
-GeneralTimeUnit = {
-  String Name;
-  Date date;
-  Boolean isCancel; // or Postpone
-  String Location; // 만약 isCancel == True 이면 Null값.
-}
+    ClassName{
 
-Lecture = {
-  String Name;
-  String Instructor;
-  List<Schedule> ScheduleList;
-  String SeparatingColor;
-}
+      Field0;
+      Field1;
+      ...
 
-Schedule = {
-  Number Start-Hour;
-  Number Start-Minute;
-  Number End-Hour;
-  Number End-Minute;
-  Week week;
-  String Location;
-}
+    }
+
+
+
+    TimeTable = {
+      String Name;
+      List<Lecture> LectureList;
+      List<GeneralTimeUnit> ExceptionalSchduleList;
+    }
+
+    GeneralTimeUnit = {
+      String Name;
+      Date date;
+      Boolean isCancel; // or Postpone
+      String Location; // 만약 isCancel == True 이면 Null값.
+    }
+
+    Lecture = {
+      String Name;
+      String Instructor;
+      List<Schedule> ScheduleList;
+      String SeparatingColor;
+    }
+
+    Schedule = {
+      Number Start-Hour;
+      Number Start-Minute;
+      Number End-Hour;
+      Number End-Minute;
+      Week week;
+      String Location;
+    }
 
 
 
