@@ -105,7 +105,7 @@
       "exceptionalSchduleList": [
         {
           "name": "현대꿈해석학 단기특강",
-          "date": 4,
+          "week": 4,
           "location": "컨퍼런슬립홀 중강당"
         }
       ],
