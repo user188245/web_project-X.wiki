@@ -111,6 +111,10 @@
         {
           "name": "현대꿈해석학 초청강사특강",
           "location": "컨퍼런슬립홀 중강당",
+          "startHour": 13,
+          "startMinute": 0,
+          "endHour": 15,
+          "endMinute": 0,
           "date": {
             "year": 2017,
             "month": 12,
