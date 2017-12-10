@@ -20,7 +20,7 @@
 
     GeneralTimeUnit = {
       String name;
-      Date date;
+      Week week;
       String location;
     }
 
