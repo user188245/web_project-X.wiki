@@ -1,7 +1,5 @@
 ##  Ajax통신을 위해 필요한 객체 구조
 
-
-
     ClassName{
 
       Field0;
@@ -13,21 +11,21 @@
 
 
     TimeTable = {
-      String t_name; //semester 대신 사용
+      String name; //semester 대신 사용
       List<Lecture> lectureList;
       List<GeneralTimeUnit> exceptionalSchduleList;
-      Date t_date;
-      Week t_week;
+      Date date;
+      Week week;
     }
 
     GeneralTimeUnit = {
-      String gt_name;
+      String name;
       Date date;
       String location;
     }
 
     Lecture = {
-      String lec_name;
+      String name;
       String instructor;
       List<Schedule> scheduleList;  
     }
