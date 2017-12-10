@@ -105,13 +105,13 @@
       "exceptionalSchduleList": [
         {
           "name": "현대꿈해석학 초청강사특강",
+          "location": "컨퍼런슬립홀 중강당",
           "date": {
             "year": 2017,
             "month": 12,
             "day": 15,
             "week": 4
-          },
-          "location": "컨퍼런슬립홀 중강당"
+          }
         }
       ],
       "date": {
