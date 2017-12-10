@@ -25,7 +25,7 @@
       Number startMinute;
       Number endHour;
       Number endMinute;
-      Date week;
+      Date date;
     }
 
     Lecture = {
