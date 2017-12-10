@@ -82,21 +82,21 @@
           "instructor": "쿨쿨자",
           "scheduleList": [
             {
-              "startHour": 10,
+              "startHour": 13,
               "startMinute": 0,
-              "endHour": 11,
-              "endMinute": 30,
+              "endHour": 16,
+              "endMinute": 0,
               "week": 0,
-              "location": "제1 취침관 201호",
+              "location": "컨퍼런슬립홀 중강당",
               "isCanceled": false
             },
             {
-              "startHour": 10,
+              "startHour": 9,
               "startMinute": 0,
-              "endHour": 12,
+              "endHour": 10,
               "endMinute": 30,
-              "week": 2,
-              "location": "제3 숙면관 403호",
+              "week": 3,
+              "location": "제1 숙면관 203호",
               "isCanceled": false
             }
           ]
