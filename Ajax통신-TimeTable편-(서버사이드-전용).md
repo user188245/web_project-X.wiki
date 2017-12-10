@@ -16,6 +16,8 @@
       String t_name; //semester 대신 사용
       List<Lecture> lectureList;
       List<GeneralTimeUnit> exceptionalSchduleList;
+      Date t_date;
+      Week t_week;
     }
 
     GeneralTimeUnit = {
