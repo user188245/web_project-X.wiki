@@ -13,43 +13,38 @@
 
 
     TimeTable = {
-      String Name;
-      List<Lecture> LectureList;
-      List<GeneralTimeUnit> ExceptionalSchduleList;
+      String t_name; //semester 대신 사용
+      List<Lecture> lectureList;
+      List<GeneralTimeUnit> exceptionalSchduleList;
     }
 
     GeneralTimeUnit = {
-      String Name;
+      String gt_name;
       Date date;
-      Boolean isCancel; // or Postpone
-      String Location; // 만약 isCancel == True 이면 Null값.
-    }
-
-    Lecture = {
-      String Name;
-      String Instructor;
-      List<Schedule> ScheduleList;
-      String SeparatingColor;
-    }
-
-    Schedule = {
-      Number Start-Hour;
-      Number Start-Minute;
-      Number End-Hour;
-      Number End-Minute;
-      Week week;
       String Location;
     }
 
+    Lecture = {
+      String lec_name;
+      String Instructor;
+      List<Schedule> scheduleList;  
+    }
 
+    Schedule = {
+      Number startHour;
+      Number startMinute;
+      Number endHour;
+      Number endMinute;
+      Week week;
+      String location;
+      Boolean isCanceled;
+    }
 
-### Ajax 통신 개요
+    Week = [Mon:0, Tue:1, Wed:2, Thu:3, Fri:4, Sat:5, Sun:6]
 
-클라이언트가 로그인을 한 뒤, 서버에 세션값을 보내주면,
-서버는 "현재시간"을 기준으로 한 클라이언트의 TimeTable객체를 보내준다.
-서버는 ExceptionalSchduleList을 TimeTable에 채워넣는 방법으로 "현재시간"을 기준으로 한 주에 존재하는 모든 GeneralScheduleUnit을 채워 넣어 준다.
-
-클라이언트가 "다음 주 혹은 저번 주, 아니면 그 이외 주" 에 해당되는 정보를 보기 위해 이벤트를 발생시키면, Ajax통신이 일어나며, 이때 클라이언트가 이런 정보를 파라미터로 넘겨줄것이다.
-[Year,Month,Day]
-서버는 이 정보에 해당되는 주(Week)에 포함된 모든 GeneralScheduleUnit을 보내주면 된다.
+    Date = {
+      Number year;
+      Number month; //0~11 대신 1~12를 사용.
+      Number day;  // 0~30 대신 1~31을 사용.
+    }
 
