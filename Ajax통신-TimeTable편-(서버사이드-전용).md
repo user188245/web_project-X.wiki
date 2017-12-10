@@ -15,12 +15,11 @@
       List<Lecture> lectureList;
       List<GeneralTimeUnit> exceptionalSchduleList;
       Date date;
-      Week week;
     }
 
     GeneralTimeUnit = {
       String name;
-      Week week;
+      Date week;
       String location;
     }
 
@@ -46,6 +45,7 @@
       Number year;
       Number month; //0~11 대신 1~12를 사용.
       Number day;  // 0~30 대신 1~31을 사용.
+      Week week;   // 일단 넣기로,,
     }
 
 ## JSON 포멧
@@ -104,15 +104,20 @@
       ],
       "exceptionalSchduleList": [
         {
-          "name": "현대꿈해석학 단기특강",
-          "week": 4,
+          "name": "현대꿈해석학 초청강사특강",
+          "date": {
+            "year": 2017,
+            "month": 12,
+            "day": 15,
+            "week": 4
+          },
           "location": "컨퍼런슬립홀 중강당"
         }
       ],
       "date": {
         "year": 2017,
         "month": 12,
-        "day": 9
-      },
-      "week": 5
+        "day": 12,
+        "week": 1
+      }
     }
