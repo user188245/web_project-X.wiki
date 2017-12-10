@@ -18,9 +18,14 @@
     }
 
     GeneralTimeUnit = {
+
       String name;
-      Date week;
       String location;
+      Number startHour;
+      Number startMinute;
+      Number endHour;
+      Number endMinute;
+      Date week;
     }
 
     Lecture = {
