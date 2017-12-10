@@ -21,7 +21,7 @@
     GeneralTimeUnit = {
       String gt_name;
       Date date;
-      String Location;
+      String location;
     }
 
     Lecture = {
