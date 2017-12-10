@@ -26,7 +26,7 @@
 
     Lecture = {
       String lec_name;
-      String Instructor;
+      String instructor;
       List<Schedule> scheduleList;  
     }
 
