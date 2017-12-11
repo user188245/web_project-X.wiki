@@ -49,7 +49,6 @@
       Number year;
       Number month; //0~11 대신 1~12를 사용.
       Number day;  // 0~30 대신 1~31을 사용.
-      Week week;   // 일단 넣기로,,
     }
 
 ## JSON 포멧
@@ -118,7 +117,6 @@
             "year": 2017,
             "month": 12,
             "day": 15,
-            "week": 4
           }
         }
       ]
