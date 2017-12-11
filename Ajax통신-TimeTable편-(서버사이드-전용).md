@@ -14,7 +14,6 @@
       String name; //semester 대신 사용
       List<Lecture> lectureList;
       List<GeneralTimeUnit> exceptionalSchduleList;
-      Date date;
     }
 
     GeneralTimeUnit = {
@@ -122,11 +121,5 @@
             "week": 4
           }
         }
-      ],
-      "date": {
-        "year": 2017,
-        "month": 12,
-        "day": 12,
-        "week": 1
-      }
+      ]
     }
