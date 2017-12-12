@@ -9,30 +9,34 @@
     }
 
 
-
     TimeTable = {
       String name; //semester 대신 사용
       List<Lecture> lectureList;
       List<GeneralTimeUnit> exceptionalSchduleList;
     }
 
+    //Monthly 스케쥴, 예를들면 보강 같은 일반일정
     GeneralTimeUnit = {
-
       String name;
       String location;
+      String text;
       Number startHour;
       Number startMinute;
       Number endHour;
       Number endMinute;
       Date date;
     }
-
+    
+    //강의
     Lecture = {
       String name;
       String instructor;
-      List<Schedule> scheduleList;  
+      String homepage;
+      //Number credit; //학기당 학점계산 파트는 시간상 아직은 계획에 없음.
+      List<Schedule> scheduleList;
     }
 
+    //Weekly 스케쥴, 
     Schedule = {
       Number startHour;
       Number startMinute;
@@ -59,6 +63,7 @@
         {
           "name": "취침학개론",
           "instructor": "최드르렁",
+          "homepage":"http://www.durrung.hanyang.ac.kr/lec/sleep2040.html",
           "scheduleList": [
             {
               "startHour": 10,
@@ -83,6 +88,7 @@
         {
           "name": "대학수면학특론",
           "instructor": "쿨쿨자",
+          "homepage":"http://www.zrg.hanyang.ac.kr/class/slp4044/2017",
           "scheduleList": [
             {
               "startHour": 13,
@@ -109,6 +115,7 @@
         {
           "name": "현대꿈해석학 초청강사특강",
           "location": "컨퍼런슬립홀 중강당",
+          "text": "특별 초청 강의, 다 듣고 마지막에 상품권 추첨하는거 잊지 않기",
           "startHour": 13,
           "startMinute": 0,
           "endHour": 15,
